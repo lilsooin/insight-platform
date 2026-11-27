@@ -1,4 +1,4 @@
-package com.insightplatform;
+package com.soo.linkvey;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

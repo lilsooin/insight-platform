@@ -1,4 +1,4 @@
-package com.insightplatform;
+package com.soo.linkvey;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

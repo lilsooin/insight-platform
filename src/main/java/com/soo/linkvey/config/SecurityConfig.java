@@ -1,4 +1,4 @@
-package com.insightplatform.config;
+package com.soo.linkvey.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

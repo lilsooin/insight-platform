@@ -1,3 +1,7 @@
 spring:
   application:
-    name: insight-platform
+    name: linkvey
+  datasource:
+    url: jdbc:mysql://localhost:3306/linkvey
+    username: root
+    password: qwer
