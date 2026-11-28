@@ -13,7 +13,8 @@ CREATE TABLE user
     status                     VARCHAR(20) DEFAULT 'ACTIVE' NOT NULL,
     created_at                 DATETIME                     NOT NULL,
     updated_at                 DATETIME                     NOT NULL,
-    created_by                 VARCHAR(50) updated_by                 VARCHAR(50),
+    created_by                 VARCHAR(50),
+    updated_by                 VARCHAR(50),
 
     CONSTRAINT uq_provider_provider_id
         UNIQUE (provider, provider_id)
@@ -134,7 +135,7 @@ CREATE TABLE response
 (
     response_id       BIGINT PRIMARY KEY AUTO_INCREMENT,
     survey_id         BIGINT                      NOT NULL,
-    survey_link_id    BIGINT                      NOT NULL,
+    survey_link_id    BIGINT, -- TBD
     participant_token VARCHAR(50)                 NOT NULL,
     status            VARCHAR(15) DEFAULT 'DRAFT' NOT NULL,
     submitted_at      DATETIME,
