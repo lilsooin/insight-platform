@@ -1,6 +1,7 @@
 spring:
   application:
     name: linkvey
+
   datasource:
     url: jdbc:mysql://localhost:3306/linkvey
     username: root
@@ -13,10 +14,12 @@ spring:
     baseline-on-migrate: false
     validate-on-migrate: true
     clean-disabled: true
+    encoding: UTF-8
 
   jpa:
     hibernate:
       ddl-auto: validate
+    open-in-view: false
 
   sql:
     init:
